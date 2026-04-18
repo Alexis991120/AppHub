@@ -2,10 +2,10 @@
   "apps": {
     "mi-app-python": {
       "name": "Mapachelas",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Software manejo de ordenes Mapachelas.",
       "icon": "🦝",
-      "drive_id": "1czJgAnXOFYVH2BYFwfhKI6KlQ1GMLei1",
+      "drive_id": "1q1x8-l0SUQ2gVItog4ULoJ3CYQuOVYd7",
       "entry_point": "receptor.py",
       "package_type": "zip"
     },
