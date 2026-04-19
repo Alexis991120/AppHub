@@ -8,15 +8,6 @@
       "drive_id": "1q1x8-l0SUQ2gVItog4ULoJ3CYQuOVYd7",
       "entry_point": "receptor.py",
       "package_type": "zip"
-    },
-    "mi-app-exe": {
-      "name": "STREAM BOARD",
-      "version": "2.1.3",
-      "description": "Software para simular streamdeck utilizando un modulo ESP32.",
-      "icon": "🖥️",
-      "drive_id": "1hpcArPSTzWaZgPrieeSZCi1M0Hcie9yC",
-      "entry_point": "StreamBoard.exe",
-      "package_type": "exe"
     }
   }
 }
